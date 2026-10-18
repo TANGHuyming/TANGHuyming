@@ -13,6 +13,7 @@
 - ⚙️ Paused **[ElitefitnessApp](https://elitefitnessapp.vercel.app/)** — a fullstack gym app
 - ⚙️ Paused **[WorkoutTrackerApp](https://workout-tracker-app-tau.vercel.app/)** — a fullstack workout tracker app
 - ⚙️ Building AutoliveInventorySystem — a fullstack inventory system for car parts
+- ⚙️ Building Dineflow — a fullstack restaurant management system (software engineering course)
 - ⚙️ Working as a fullstack developer for AUPP IT Development Department
 - 📘 Expanding into backend development with **Next.js** and Laravel
 - 🎮 Off-screen: survival games (Minecraft and 7 Days to Die) and volleyball keep me sane
