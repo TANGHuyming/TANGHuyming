@@ -65,9 +65,10 @@
 
 ### Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TANGHuyming&bg_color=0d1117&color=36BCF7&line=36BCF7&point=ffffff&area=true&hide_border=true" alt="Activity graph" width="100%"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TANGHuyming/TANGHuyming/output/github-snake-dark.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/TANGHuyming/TANGHuyming/output/github-snake.svg" width="100%"/>
+</picture>
 
 ---
 
