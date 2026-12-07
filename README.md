@@ -1,5 +1,5 @@
 <!-- Waving animated header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,1,2&height=200&section=header&text=TANG%20Huyming&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20Cambodia&descAlignY=58&descSize=18" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=200&section=header&text=TANG%20Huyming&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Developer%20%7C%20Cambodia&descAlignY=58&descSize=18" alt="header"/>
 
 <h1 align="center">
   Hi, I'm Huyming
@@ -81,4 +81,4 @@
 [![YouTube](https://img.shields.io/badge/YouTube-HuyMingPlays-FF0000?style=flat&logo=youtube)](https://www.youtube.com/@HuyMingPlays)
 
 <!-- Waving animated footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,1,2&height=120&section=footer" alt="footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=120&section=footer" alt="footer"/>
