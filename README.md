@@ -25,7 +25,7 @@
 - ⚙️ Paused **[AutoliveKH](https://autoliveapp.vercel.app/)** — a fullstack ecommerce app
 - ⚙️ Paused **[ElitefitnessApp](https://elitefitnessapp.vercel.app/)** — a fullstack gym app
 - ⚙️ Paused **[WorkoutTrackerApp](https://workout-tracker-app-tau.vercel.app/)** — a fullstack workout tracker app
-- ⚙️ Building AutoliveInventorySystem — a fullstack inventory system for car parts
+- ⚙️ Private AutoliveInventorySystem — a fullstack inventory system for car parts
 - ⚙️ Paused **[Dineflow](https://dineflow-sable.vercel.app/)** — a fullstack restaurant management system (software engineering course)
 - ⚙️ Working as an apprentice fullstack developer for AUPP IT Development Department
 - 📘 Expanding into junior fullstack development with **NextJS** and **Laravel+VueJS**
