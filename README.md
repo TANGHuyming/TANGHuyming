@@ -27,7 +27,7 @@
 - ⚙️ Paused **[WorkoutTrackerApp](https://workout-tracker-app-tau.vercel.app/)** — a fullstack workout tracker app
 - ⚙️ Private **AutoliveInventorySystem** — a fullstack inventory system for car parts
 - ⚙️ Paused **[Dineflow](https://dineflow-sable.vercel.app/)** — a fullstack restaurant management system (software engineering course)
-- ⚙️ Private **VolleyballManager** — a fullstack volleyball session management system
+- ⚙️ Ongoing **[VolleyballManager](https://volleyball-manager-app.vercel.app/)** — a fullstack volleyball session management system
 - ⚙️ Working as an apprentice fullstack developer for AUPP IT Development Department
 - 📘 Expanding into junior fullstack development with **NextJS** and **Laravel+VueJS**
 - 🎮 Off-screen: survival games (Minecraft and 7 Days to Die) and volleyball keep me sane
